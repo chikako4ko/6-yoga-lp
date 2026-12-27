@@ -777,6 +777,11 @@
   .nav-btn { white-space: nowrap; flex-shrink: 0; }
   @media (min-width: 601px) { .sp { display: none; } }
   @media (max-width: 600px) { .nav { padding: 12px 16px; } .nav-logo { font-size: 15px; } .nav-btn { padding: 10px 18px; } }
+  .movies { max-width: 960px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  .movie-frame { aspect-ratio: 16 / 9; border-radius: 16px; overflow: hidden; background: rgba(255,255,255,0.1); }
+  .movie-frame iframe { width: 100%; height: 100%; border: 0; display: block; }
+  .movie figcaption { margin-top: 12px; font-size: 15px; color: white; }
+  @media (max-width: 700px) { .movies { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
@@ -820,9 +825,25 @@
   <div class="reveal">
     <p class="section-label">VOICE</p>
     <h2 class="section-title">参加された方の声</h2>
-    <p class="section-desc">アンケートからご紹介します。</p>
+    <h3 class="voice-group" style="margin-top:36px">🎥 動画で見る体験者の声</h3>
+    <div class="movies">
+      <figure class="movie">
+        <div class="movie-frame"><iframe src="https://www.youtube-nocookie.com/embed/rz7nrDu7SCg?rel=0&amp;playsinline=1" title="朝ヨガ りゅうさんの声" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+        <figcaption>☀️ 朝ヨガ<br><strong>りゅうさん</strong>　11ヶ月継続中</figcaption>
+      </figure>
+      <figure class="movie">
+        <div class="movie-frame"><iframe src="https://www.youtube-nocookie.com/embed/uCVKX8vaQiE?rel=0&amp;playsinline=1" title="おやすみ15分ヨガ アニーさんの声" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+        <figcaption>🌙 おやすみ15分ヨガ<br><strong>アニーさん</strong>　1年継続中</figcaption>
+      </figure>
+    </div>
+    <p class="section-desc" style="margin-top:48px">アンケートからもご紹介します。</p>
     <h3 class="voice-group">☀️ 朝ヨガ</h3>
-    <p class="voice-lead">こんな声が届いています</p>
+    <div class="voices trio">
+      <figure class="voice"><blockquote>こんなに続けられると思ってなかったので、朝起きるのが習慣になりつつあってとても嬉しいです。</blockquote><figcaption>朝ヨガ 1ヶ月目の参加者</figcaption></figure>
+      <figure class="voice"><blockquote>朝整えた状態が1日中ずっと継続できるような、穏やかな日々になっています。</blockquote><figcaption>朝ヨガ 4ヶ月目以上の参加者</figcaption></figure>
+      <figure class="voice"><blockquote>10分という短さもあり、なんとかここまで続けられています。自分でもスゴイ！と思っています！</blockquote><figcaption>朝ヨガ 参加者</figcaption></figure>
+    </div>
+    <p class="voice-lead" style="margin-top:32px">こんな声も届いています</p>
     <div class="results-grid" style="margin-bottom:0">
       <div class="result-item"><span class="result-check">✓</span>朝の体が楽になった</div>
       <div class="result-item"><span class="result-check">✓</span>肩や腰が軽くなった</div>
@@ -831,7 +852,7 @@
     <h3 class="voice-group" style="margin-top:56px">🌙 おやすみ15分ヨガ</h3>
     <div class="voices trio">
       <figure class="voice"><blockquote>終わったあと足がポカポカと温かくなりました。</blockquote><figcaption>おやすみ15分ヨガ 参加者</figcaption></figure>
-      <figure class="voice"><blockquote>ゆっくりとした動きで、リラックス出来ました。最後の脱力するところが、気持ちよかったです。</blockquote><figcaption>おやすみ15分ヨガ 参加者</figcaption></figure>
+      <figure class="voice"><blockquote>ゆっくり呼吸するとすごくリラックスすることに気づきました。</blockquote><figcaption>おやすみ15分ヨガ 参加者</figcaption></figure>
       <figure class="voice"><blockquote>お休みヨガがある日は、夜リラックスできています。</blockquote><figcaption>おやすみ15分ヨガ 5ヶ月目の参加者</figcaption></figure>
     </div>
   </div>
@@ -921,7 +942,7 @@
       <h2 class="section-title-dark">まずは無料で<br>体感してください</h2>
       <p class="section-desc-dark">
         申し込み前に、雰囲気を体験できます。<br>
-        パジャマのまま、カメラオフでも大丈夫です。
+        パジャマのままで大丈夫。<br>お顔は映らなくてもかまいません。
       </p>
     </div>
     <div class="trial-cards reveal">
@@ -983,7 +1004,7 @@
         <div class="flow-num">4</div>
         <div class="flow-content">
           <div class="flow-title">パジャマのまま参加</div>
-          <div class="flow-desc">ヨガマット不要。カメラオフでもOKです。まず体感してみてください🌿</div>
+          <div class="flow-desc">ヨガマット不要。お顔は映らなくて大丈夫です。まず体感してみてください🌿</div>
         </div>
       </div>
     </div>
